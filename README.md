@@ -1,100 +1,98 @@
 <h1 align="center">Bhakti Nimaj</h1>
-<h3 align="center">Full Stack Developer building production-grade systems</h3>
+<h3 align="center">Full Stack Developer — Java · Spring Boot · React · TypeScript</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Java+%2B+Spring+Boot+%2B+React+%2B+TypeScript+%2B+PostgreSQL;JWT+Auth+%7C+Real-Time+SSE+%7C+State+Machines+%7C+Concurrency;Turning+complex+backend+problems+into+clean+APIs" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1200&color=2F81F7&center=true&vCenter=true&width=700&lines=Two+projects%2C+built+to+production+standard;Backend+depth+%2B+real+accessibility+engineering;Spring+Boot+%7C+React+%7C+PostgreSQL+%7C+SSE+%7C+JWT" alt="Typing SVG" />
 </p>
 
-
-
-<div align="center">
-
-| 🏗️ Building | 🎓 Focus | 🔥 Currently |
-|:---:|:---:|:---:|
-| Full-stack systems w/ real backend depth | Backend Engineering & System Design | DSA + Advanced Spring Boot |
-
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/bhakti-nimaj-aa356327b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/Mumbai,_India-555?style=flat-square&logo=googlemaps&logoColor=white" />
+  <img src="https://komarev.com/ghpvc/?username=Bhakti0394&style=flat-square&color=2F81F7&label=Profile+views" />
+</p>
 
 ---
 
-### 🚀 Flagship Project
+I build full-stack systems where the hard part is real: concurrency, live data, and a user who must be able to finish the task.
 
-<table>
-<tr>
-<td width="100%">
+Two projects below. Each one solves a problem I can name, and each one goes past the tutorial layer.
 
-#### 🍽️ QShift — Smart Pre-order & Kitchen Scheduling Platform
-*Eliminates canteen queues through meal pre-ordering, pickup-slot scheduling, and real-time kitchen capacity optimization.*
+---
 
-**This isn't a tutorial project — it's engineered like a real production system:**
+## ♿ Nirbandha
 
-| Capability | Engineering Detail |
+> **Work, without barriers.** — a job platform for disabled job seekers.
+
+Every job answers one question before you apply: *will this workplace work for me?*
+
+Most job boards describe the role and the city. Nirbandha also describes the workplace — and makes the employer keep a record of what they promised.
+
+| Capability | Engineering detail |
 |---|---|
-| 🔐 **Security** | JWT auth with full role-based access control |
-| ⚡ **Real-Time** | Server-Sent Events (SSE) streaming live order updates |
-| 🔄 **Reliability** | Order lifecycle state machine with rollback handling |
-| 🔒 **Concurrency** | Pessimistic locking + deadlock resolution under load |
-| 📦 **Inventory** | Recipe-linked stock deduction, auto-synced with orders |
-| 🧠 **Optimization** | Capacity-based auto-assignment for kitchen scheduling |
+| 🪪 **Accessibility Passport** | Each access need is marked **met**, **not met** or **unknown**, with a source and a date. No silent claims. |
+| 🖐️ **Hands-free control** | The whole site runs on hand gestures, eye gaze or voice. One input at a time, so a stray hand never fights a stray look. |
+| 💬 **Public employer answers** | A candidate asks about a gap. The answer is dated and saved for every candidate who looks at that job. |
+| 🛡️ **Trust level from evidence** | Employer claims, employer statements, candidate confirmations and page checks build the badge. Not a self-set label. |
+| ♿ **Accessible by default** | Text size, spacing, contrast, dyslexia font, reading ruler, read-aloud, distraction-free mode and a guided tour. |
+| 🏢 **Employer portal** | Companies state accommodations honestly, answer questions and review applicants. |
 
-**Stack:** `Java` `Spring Boot` `React` `TypeScript` `PostgreSQL` `REST APIs`
+`React 19` `TypeScript` `TanStack Start` `Node.js` `SQLite`
 
 <p>
-<a href="https://github.com/Bhakti0394/QShift-frontend"><img src="https://img.shields.io/badge/Frontend_Repo-View_Code-2F81F7?style=flat-square&logo=react&logoColor=white" /></a>
-<a href="https://github.com/Bhakti0394/QShift-backend"><img src="https://img.shields.io/badge/Backend_Repo-View_Code-6DB33F?style=flat-square&logo=springboot&logoColor=white" /></a>
+<a href="https://github.com/Bhakti0394/Nirbandha"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
-</td>
-</tr>
-</table>
+---
+
+## 🍽️ QShift
+
+> **Wait time, engineered out.** — a pre-order and kitchen scheduling platform.
+
+Order ahead, pick a pickup slot, and watch the kitchen move on a live queue.
+
+Queues are not slow food. They are unplanned demand. QShift takes the order before cooking starts, so the kitchen cooks exactly what was ordered — and throws less away.
+
+| Capability | Engineering detail |
+|---|---|
+| ⚡ **Live order tracking** | Server-Sent Events push each status change, with 15s polling as a fallback if the stream drops. |
+| 🔄 **Order state machine** | Strict `PENDING → COOKING → READY → COMPLETED` transitions with cancellation and rollback, all timestamped. |
+| 🔒 **Locking that holds** | Pessimistic row locks under concurrent order promotion, after I found and fixed a real database deadlock. |
+| 📦 **Inventory from recipes** | Stock is deducted per dish as cooking starts, and a stock problem never blocks the kitchen. |
+| 🧠 **Capacity routing** | Orders go to the least-loaded active chef. Backup staff are suggested past 80% of capacity. |
+| 🕒 **Timezone-correct metrics** | Kitchen analytics run on `Asia/Kolkata`, after a bug that read zero for the first 5.5 hours of each day. |
+
+`Java 17` `Spring Boot 3` `PostgreSQL` `React 18` `TypeScript` `JWT` `SSE`
+
+<p>
+<a href="https://github.com/Bhakti0394/QShift-frontend"><img src="https://img.shields.io/badge/Frontend_Repo-2F81F7?style=for-the-badge&logo=react&logoColor=white" /></a>
+<a href="https://github.com/Bhakti0394/QShift-backend"><img src="https://img.shields.io/badge/Backend_Repo-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" /></a>
+</p>
 
 ---
 
 ### 🛠️ Tech Stack
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <br/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-  <br/>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
-  <img src="https://img.shields.io/badge/REST_APIs-005571?style=flat-square&logo=fastapi&logoColor=white" />
-  <br/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-  <br/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,postgres,ts,react,nodejs,html,css,git,github,postman,vscode&theme=dark" />
 </p>
-
----
-
-### 🎯 Interests
-
-`Full Stack Development` · `Backend Engineering` · `API & Database Design` · `Hackathons` · `Building real-world software`
 
 ---
 
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Bhakti0394&hide_border=true" height="165" />
+  <img src="https://streak-stats.demolab.com?user=Bhakti0394&hide_border=true&theme=transparent" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Bhakti0394&show_icons=true&hide_border=true&theme=transparent&hide_rank=true" height="160" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bhakti0394&layout=compact&hide_border=true&theme=transparent&langs_count=6" height="150" />
 </p>
 
 ---
 
-### 🔗 Connect With Me
+### 🎯 What I am working on
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/bhakti-nimaj-aa356327b/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
+`Backend engineering` · `System design` · `Accessibility` · `Real-time systems` · `Hackathons`
 
-<p align="center"><i>⭐️ From <a href="https://github.com/Bhakti0394">Bhakti0394</a></i></p>
+<p align="center"><i>Open to full-stack and backend roles. Reach me on <a href="https://www.linkedin.com/in/bhakti-nimaj-aa356327b/">LinkedIn</a>.</i></p>
