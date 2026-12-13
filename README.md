@@ -15,7 +15,6 @@
 
 I build full-stack systems where the hard part is real: concurrency, live data, and a user who must be able to finish the task.
 
-Two projects below. Each one solves a problem I can name, and each one goes past the tutorial layer.
 
 ---
 
